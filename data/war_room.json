@@ -52455,26 +52455,26 @@
       "id": 464,
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "TOT -105",
+        "spread_details": "TOT -110",
         "home_spread": 0.5,
         "home_spread_odds": -120.0,
-        "away_spread_odds": -120.0,
+        "away_spread_odds": -115.0,
         "total": 2.5,
-        "over_odds": -105.0,
-        "under_odds": -120.0,
-        "home_moneyline": 300,
-        "away_moneyline": -105,
-        "draw_moneyline": 245.0
+        "over_odds": 100.0,
+        "under_odds": -125.0,
+        "home_moneyline": 310,
+        "away_moneyline": -110,
+        "draw_moneyline": 250.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "Sunderland",
-        "temp_c": 7.6,
-        "precip_probability_pct": 16,
+        "temp_c": 7.8,
+        "precip_probability_pct": 19,
         "precip_mm": 0.0,
-        "wind_kmh": 16.9,
-        "cloud_cover_pct": 62,
+        "wind_kmh": 16.2,
+        "cloud_cover_pct": 75,
         "forecast_hour": "2026-11-29T14:00"
       },
       "pregame_home_form": {
@@ -52523,7 +52523,7 @@
           "ga": 5
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 57.86086956521739,
       "wr_breakdown_kickoff": {
         "base": 58.0,
@@ -52604,26 +52604,26 @@
       "id": 465,
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "LIV -135",
+        "spread_details": "LIV -140",
         "home_spread": 0.5,
         "home_spread_odds": 105.0,
-        "away_spread_odds": -145.0,
+        "away_spread_odds": -150.0,
         "total": 2.5,
-        "over_odds": -175.0,
-        "under_odds": 140.0,
-        "home_moneyline": 350,
-        "away_moneyline": -135,
-        "draw_moneyline": 300.0
+        "over_odds": -165.0,
+        "under_odds": 135.0,
+        "home_moneyline": 370,
+        "away_moneyline": -140,
+        "draw_moneyline": 295.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T12:00Z",
       "pregame_weather": {
         "city": "Liverpool",
-        "temp_c": 7.5,
+        "temp_c": 8.6,
         "precip_probability_pct": 90,
-        "precip_mm": 0.0,
-        "wind_kmh": 14.8,
-        "cloud_cover_pct": 81,
+        "precip_mm": 0.3,
+        "wind_kmh": 15.8,
+        "cloud_cover_pct": 73,
         "forecast_hour": "2026-11-29T12:00"
       },
       "pregame_home_form": {
@@ -52672,7 +52672,7 @@
           "ga": 4
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 51.0,
       "wr_breakdown_kickoff": {
         "base": 46.0,
@@ -52758,13 +52758,13 @@
         "home_spread_odds": -110.0,
         "away_spread_odds": -125.0,
         "total": 2.5,
-        "over_odds": -155.0,
-        "under_odds": 125.0,
+        "over_odds": -160.0,
+        "under_odds": 130.0,
         "home_moneyline": 100,
         "away_moneyline": 255,
         "draw_moneyline": 275.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T16:30Z",
       "pregame_weather": {
         "city": "London",
@@ -52772,7 +52772,7 @@
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
         "wind_kmh": 8.6,
-        "cloud_cover_pct": 88,
+        "cloud_cover_pct": 90,
         "forecast_hour": "2026-11-29T16:00"
       },
       "pregame_home_form": {
@@ -52821,7 +52821,7 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 50.0,
       "wr_breakdown_kickoff": {
         "base": 50.0,
@@ -52907,13 +52907,13 @@
         "home_spread_odds": -110.0,
         "away_spread_odds": -125.0,
         "total": 2.5,
-        "over_odds": -155.0,
-        "under_odds": 125.0,
+        "over_odds": -160.0,
+        "under_odds": 130.0,
         "home_moneyline": 100,
         "away_moneyline": 255,
         "draw_moneyline": 275.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T16:30Z",
       "pregame_weather": {
         "city": "London",
@@ -52921,7 +52921,7 @@
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
         "wind_kmh": 8.6,
-        "cloud_cover_pct": 88,
+        "cloud_cover_pct": 90,
         "forecast_hour": "2026-11-29T16:00"
       },
       "pregame_home_form": {
@@ -52970,7 +52970,7 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 54.982608695652175,
       "wr_breakdown_kickoff": {
         "base": 51.0,
@@ -53056,21 +53056,21 @@
         "home_spread_odds": -115.0,
         "away_spread_odds": -120.0,
         "total": 2.5,
-        "over_odds": -125.0,
-        "under_odds": 100.0,
+        "over_odds": -140.0,
+        "under_odds": 115.0,
         "home_moneyline": -105,
-        "away_moneyline": 285,
+        "away_moneyline": 275,
         "draw_moneyline": 265.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "London",
-        "temp_c": 10.6,
+        "temp_c": 10.8,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 10.4,
-        "cloud_cover_pct": 9,
+        "wind_kmh": 11.9,
+        "cloud_cover_pct": 0,
         "forecast_hour": "2026-11-29T14:00"
       },
       "pregame_home_form": {
@@ -53119,7 +53119,7 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 55.313043478260866,
       "wr_breakdown_kickoff": {
         "base": 55.0,
@@ -53205,21 +53205,21 @@
         "home_spread_odds": -115.0,
         "away_spread_odds": -120.0,
         "total": 2.5,
-        "over_odds": -125.0,
-        "under_odds": 100.0,
+        "over_odds": -140.0,
+        "under_odds": 115.0,
         "home_moneyline": -105,
-        "away_moneyline": 285,
+        "away_moneyline": 275,
         "draw_moneyline": 265.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "London",
-        "temp_c": 10.6,
+        "temp_c": 10.8,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 10.4,
-        "cloud_cover_pct": 9,
+        "wind_kmh": 11.9,
+        "cloud_cover_pct": 0,
         "forecast_hour": "2026-11-29T14:00"
       },
       "pregame_home_form": {
@@ -53268,7 +53268,7 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 29.4,
       "wr_breakdown_kickoff": {
         "base": 29.0,
@@ -130451,26 +130451,26 @@
       "note": "Pass; raw 25%, market 25%, blended 25% vs 26% implied -> EV -4.3%.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "LIV -135",
+        "spread_details": "LIV -140",
         "home_spread": 0.5,
         "home_spread_odds": 105.0,
-        "away_spread_odds": -145.0,
+        "away_spread_odds": -150.0,
         "total": 2.5,
-        "over_odds": -175.0,
-        "under_odds": 140.0,
-        "home_moneyline": 350,
-        "away_moneyline": -135,
-        "draw_moneyline": 300.0
+        "over_odds": -165.0,
+        "under_odds": 135.0,
+        "home_moneyline": 370,
+        "away_moneyline": -140,
+        "draw_moneyline": 295.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T12:00Z",
       "pregame_weather": {
         "city": "Liverpool",
-        "temp_c": 7.5,
+        "temp_c": 8.6,
         "precip_probability_pct": 90,
-        "precip_mm": 0.0,
-        "wind_kmh": 14.8,
-        "cloud_cover_pct": 81,
+        "precip_mm": 0.3,
+        "wind_kmh": 15.8,
+        "cloud_cover_pct": 73,
         "forecast_hour": "2026-11-29T12:00"
       },
       "pregame_home_form": {
@@ -130519,7 +130519,7 @@
           "ga": 4
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 25.0,
       "wr_breakdown_kickoff": {
         "base": 25.0,
@@ -130568,26 +130568,26 @@
       "note": "Pass; raw 55%, market 55%, blended 55% vs 59% implied -> EV -7.2%.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "LIV -135",
+        "spread_details": "LIV -140",
         "home_spread": 0.5,
         "home_spread_odds": 105.0,
-        "away_spread_odds": -145.0,
+        "away_spread_odds": -150.0,
         "total": 2.5,
-        "over_odds": -175.0,
-        "under_odds": 140.0,
-        "home_moneyline": 350,
-        "away_moneyline": -135,
-        "draw_moneyline": 300.0
+        "over_odds": -165.0,
+        "under_odds": 135.0,
+        "home_moneyline": 370,
+        "away_moneyline": -140,
+        "draw_moneyline": 295.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T12:00Z",
       "pregame_weather": {
         "city": "Liverpool",
-        "temp_c": 7.5,
+        "temp_c": 8.6,
         "precip_probability_pct": 90,
-        "precip_mm": 0.0,
-        "wind_kmh": 14.8,
-        "cloud_cover_pct": 81,
+        "precip_mm": 0.3,
+        "wind_kmh": 15.8,
+        "cloud_cover_pct": 73,
         "forecast_hour": "2026-11-29T12:00"
       },
       "pregame_home_form": {
@@ -130636,7 +130636,7 @@
           "ga": 4
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 56.91304347826087,
       "wr_breakdown_kickoff": {
         "base": 55.0,
@@ -130685,25 +130685,25 @@
       "note": "Pass; raw 62%, market 61%, blended 62% vs 64% implied -> EV -4.0%.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "BHA -180",
+        "spread_details": "BHA -190",
         "home_spread": -1.5,
-        "home_spread_odds": 140.0,
-        "away_spread_odds": -200.0,
+        "home_spread_odds": 130.0,
+        "away_spread_odds": -185.0,
         "total": 3.5,
         "over_odds": 135.0,
         "under_odds": -165.0,
-        "home_moneyline": -180,
-        "away_moneyline": 450,
-        "draw_moneyline": 350.0
+        "home_moneyline": -190,
+        "away_moneyline": 475,
+        "draw_moneyline": 360.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "Falmer",
-        "temp_c": 10.0,
+        "temp_c": 10.2,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 13.7,
+        "wind_kmh": 14.4,
         "cloud_cover_pct": 0,
         "forecast_hour": "2026-11-29T14:00"
       },
@@ -130753,7 +130753,7 @@
           "ga": 9
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 65.79130434782608,
       "wr_breakdown_kickoff": {
         "base": 62.0,
@@ -130802,25 +130802,25 @@
       "note": "Pass; raw 62%, market 62%, blended 62% vs 67% implied -> EV -7.3%.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "BHA -180",
+        "spread_details": "BHA -190",
         "home_spread": -1.5,
-        "home_spread_odds": 140.0,
-        "away_spread_odds": -200.0,
+        "home_spread_odds": 130.0,
+        "away_spread_odds": -185.0,
         "total": 3.5,
         "over_odds": 135.0,
         "under_odds": -165.0,
-        "home_moneyline": -180,
-        "away_moneyline": 450,
-        "draw_moneyline": 350.0
+        "home_moneyline": -190,
+        "away_moneyline": 475,
+        "draw_moneyline": 360.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "Falmer",
-        "temp_c": 10.0,
+        "temp_c": 10.2,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 13.7,
+        "wind_kmh": 14.4,
         "cloud_cover_pct": 0,
         "forecast_hour": "2026-11-29T14:00"
       },
@@ -130870,7 +130870,7 @@
           "ga": 9
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 57.791304347826085,
       "wr_breakdown_kickoff": {
         "base": 62.0,
@@ -130919,25 +130919,25 @@
       "note": "Pass; raw 62%, market 59%, blended 61% vs 62% implied -> EV -2.5%.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "BHA -180",
+        "spread_details": "BHA -190",
         "home_spread": -1.5,
-        "home_spread_odds": 140.0,
-        "away_spread_odds": -200.0,
+        "home_spread_odds": 130.0,
+        "away_spread_odds": -185.0,
         "total": 3.5,
         "over_odds": 135.0,
         "under_odds": -165.0,
-        "home_moneyline": -180,
-        "away_moneyline": 450,
-        "draw_moneyline": 350.0
+        "home_moneyline": -190,
+        "away_moneyline": 475,
+        "draw_moneyline": 360.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "Falmer",
-        "temp_c": 10.0,
+        "temp_c": 10.2,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 13.7,
+        "wind_kmh": 14.4,
         "cloud_cover_pct": 0,
         "forecast_hour": "2026-11-29T14:00"
       },
@@ -130987,7 +130987,7 @@
           "ga": 9
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 60.80869565217391,
       "wr_breakdown_kickoff": {
         "base": 61.0,
@@ -131041,21 +131041,21 @@
         "home_spread_odds": -115.0,
         "away_spread_odds": -120.0,
         "total": 2.5,
-        "over_odds": -125.0,
-        "under_odds": 100.0,
+        "over_odds": -140.0,
+        "under_odds": 115.0,
         "home_moneyline": -105,
-        "away_moneyline": 285,
+        "away_moneyline": 275,
         "draw_moneyline": 265.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "London",
-        "temp_c": 10.6,
+        "temp_c": 10.8,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 10.4,
-        "cloud_cover_pct": 9,
+        "wind_kmh": 11.9,
+        "cloud_cover_pct": 0,
         "forecast_hour": "2026-11-29T14:00"
       },
       "pregame_home_form": {
@@ -131104,7 +131104,7 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 47.0,
       "wr_breakdown_kickoff": {
         "base": 47.0,
@@ -131153,26 +131153,26 @@
       "note": "Pass; raw 43%, market 38%, blended 41% vs 40% implied -> EV +1.7%.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "BOU +145",
+        "spread_details": "BOU +150",
         "home_spread": 0.5,
-        "home_spread_odds": -185.0,
-        "away_spread_odds": 130.0,
+        "home_spread_odds": -190.0,
+        "away_spread_odds": 135.0,
         "total": 2.5,
-        "over_odds": -125.0,
-        "under_odds": 100.0,
-        "home_moneyline": 190,
-        "away_moneyline": 145,
-        "draw_moneyline": 245.0
+        "over_odds": -120.0,
+        "under_odds": -105.0,
+        "home_moneyline": 185,
+        "away_moneyline": 150,
+        "draw_moneyline": 240.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "London",
-        "temp_c": 10.6,
+        "temp_c": 10.8,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 10.4,
-        "cloud_cover_pct": 9,
+        "wind_kmh": 11.9,
+        "cloud_cover_pct": 0,
         "forecast_hour": "2026-11-29T14:00"
       },
       "pregame_home_form": {
@@ -131221,7 +131221,7 @@
           "ga": 10
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 42.0,
       "wr_breakdown_kickoff": {
         "base": 41.0,
@@ -131270,26 +131270,26 @@
       "note": "Pass; raw 43%, market 40%, blended 41% vs 43% implied -> EV -2.9%.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "BOU +145",
+        "spread_details": "BOU +150",
         "home_spread": 0.5,
-        "home_spread_odds": -185.0,
-        "away_spread_odds": 130.0,
+        "home_spread_odds": -190.0,
+        "away_spread_odds": 135.0,
         "total": 2.5,
-        "over_odds": -125.0,
-        "under_odds": 100.0,
-        "home_moneyline": 190,
-        "away_moneyline": 145,
-        "draw_moneyline": 245.0
+        "over_odds": -120.0,
+        "under_odds": -105.0,
+        "home_moneyline": 185,
+        "away_moneyline": 150,
+        "draw_moneyline": 240.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "London",
-        "temp_c": 10.6,
+        "temp_c": 10.8,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 10.4,
-        "cloud_cover_pct": 9,
+        "wind_kmh": 11.9,
+        "cloud_cover_pct": 0,
         "forecast_hour": "2026-11-29T14:00"
       },
       "pregame_home_form": {
@@ -131338,7 +131338,7 @@
           "ga": 10
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 42.0,
       "wr_breakdown_kickoff": {
         "base": 41.0,
@@ -131387,26 +131387,26 @@
       "note": "Pass; raw 53%, market 46%, blended 50% vs 49% implied -> EV +1.8%.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "BOU +145",
+        "spread_details": "BOU +150",
         "home_spread": 0.5,
-        "home_spread_odds": -185.0,
-        "away_spread_odds": 130.0,
+        "home_spread_odds": -190.0,
+        "away_spread_odds": 135.0,
         "total": 2.5,
-        "over_odds": -125.0,
-        "under_odds": 100.0,
-        "home_moneyline": 190,
-        "away_moneyline": 145,
-        "draw_moneyline": 245.0
+        "over_odds": -120.0,
+        "under_odds": -105.0,
+        "home_moneyline": 185,
+        "away_moneyline": 150,
+        "draw_moneyline": 240.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "London",
-        "temp_c": 10.6,
+        "temp_c": 10.8,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 10.4,
-        "cloud_cover_pct": 9,
+        "wind_kmh": 11.9,
+        "cloud_cover_pct": 0,
         "forecast_hour": "2026-11-29T14:00"
       },
       "pregame_home_form": {
@@ -131455,7 +131455,7 @@
           "ga": 10
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 50.0,
       "wr_breakdown_kickoff": {
         "base": 50.0,
@@ -131504,26 +131504,26 @@
       "note": "Pass; raw 29%, market 28%, blended 28% vs 29% implied -> EV -3.1%.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "TOT -105",
+        "spread_details": "TOT -110",
         "home_spread": 0.5,
         "home_spread_odds": -120.0,
-        "away_spread_odds": -120.0,
+        "away_spread_odds": -115.0,
         "total": 2.5,
-        "over_odds": -105.0,
-        "under_odds": -120.0,
-        "home_moneyline": 300,
-        "away_moneyline": -105,
-        "draw_moneyline": 245.0
+        "over_odds": 100.0,
+        "under_odds": -125.0,
+        "home_moneyline": 310,
+        "away_moneyline": -110,
+        "draw_moneyline": 250.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "Sunderland",
-        "temp_c": 7.6,
-        "precip_probability_pct": 16,
+        "temp_c": 7.8,
+        "precip_probability_pct": 19,
         "precip_mm": 0.0,
-        "wind_kmh": 16.9,
-        "cloud_cover_pct": 62,
+        "wind_kmh": 16.2,
+        "cloud_cover_pct": 75,
         "forecast_hour": "2026-11-29T14:00"
       },
       "pregame_home_form": {
@@ -131572,7 +131572,7 @@
           "ga": 5
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 28.0,
       "wr_breakdown_kickoff": {
         "base": 28.0,
@@ -131621,26 +131621,26 @@
       "note": "Pass; raw 53%, market 51%, blended 52% vs 56% implied -> EV -6.0%.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "TOT -105",
+        "spread_details": "TOT -110",
         "home_spread": 0.5,
         "home_spread_odds": -120.0,
-        "away_spread_odds": -120.0,
+        "away_spread_odds": -115.0,
         "total": 2.5,
-        "over_odds": -105.0,
-        "under_odds": -120.0,
-        "home_moneyline": 300,
-        "away_moneyline": -105,
-        "draw_moneyline": 245.0
+        "over_odds": 100.0,
+        "under_odds": -125.0,
+        "home_moneyline": 310,
+        "away_moneyline": -110,
+        "draw_moneyline": 250.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T14:05Z",
       "pregame_weather": {
         "city": "Sunderland",
-        "temp_c": 7.6,
-        "precip_probability_pct": 16,
+        "temp_c": 7.8,
+        "precip_probability_pct": 19,
         "precip_mm": 0.0,
-        "wind_kmh": 16.9,
-        "cloud_cover_pct": 62,
+        "wind_kmh": 16.2,
+        "cloud_cover_pct": 75,
         "forecast_hour": "2026-11-29T14:00"
       },
       "pregame_home_form": {
@@ -131689,7 +131689,7 @@
           "ga": 5
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 52.96521739130435,
       "wr_breakdown_kickoff": {
         "base": 52.0,
@@ -131743,13 +131743,13 @@
         "home_spread_odds": -110.0,
         "away_spread_odds": -125.0,
         "total": 2.5,
-        "over_odds": -155.0,
-        "under_odds": 125.0,
+        "over_odds": -160.0,
+        "under_odds": 130.0,
         "home_moneyline": 100,
         "away_moneyline": 255,
         "draw_moneyline": 275.0
       },
-      "pregame_odds_captured_at": "2026-11-29T00:17:51",
+      "pregame_odds_captured_at": "2026-11-29T08:27:23",
       "kickoff": "2026-11-29T16:30Z",
       "pregame_weather": {
         "city": "London",
@@ -131757,7 +131757,7 @@
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
         "wind_kmh": 8.6,
-        "cloud_cover_pct": 88,
+        "cloud_cover_pct": 90,
         "forecast_hour": "2026-11-29T16:00"
       },
       "pregame_home_form": {
@@ -131806,7 +131806,7 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-11-29T00:17:51",
+      "pregame_intel_captured_at": "2026-11-29T08:27:23",
       "wr_confidence_kickoff": 55.96521739130435,
       "wr_breakdown_kickoff": {
         "base": 52.0,
