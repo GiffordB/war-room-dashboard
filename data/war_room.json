@@ -52750,8 +52750,8 @@
       "selection": "Under 2.5",
       "odds": 105,
       "stake": 0.0,
-      "result": "pending",
-      "profit_loss": 0.0,
+      "result": "loss",
+      "profit_loss": -0.0,
       "notes": "Arsenal have conceded 7 in 11 (2 in 5 at home); four of their last five league games had 2 goals or fewer.\nArteta's side in a top-of-table game tends to be controlled rather than open.\nCounter: City's back four is unsettled (premierleague.com) and City games average 3.3 goals.\nA lean, not a stake: coin-flip confidence (50%) at plus money.\nLine pulled 23:08 UTC and re-pulled 23:10 UTC 27 Nov (DraftKings): no movement.",
       "wr_confidence": 50.0,
       "war_room_line": "Under 2.5: raw read 54%, market no-vig 46%, blended 50%",
@@ -52889,6 +52889,13 @@
         "model": "claude-opus-5-5",
         "graded_at": "2026-11-27T23:11:46",
         "rubric_version": 5
+      },
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 2,
+        "away_score": 2,
+        "kickoff": "2026-11-29T16:30Z"
       }
     },
     {
@@ -52899,8 +52906,8 @@
       "selection": "Arsenal to Win",
       "odds": 100,
       "stake": 0.0,
-      "result": "pending",
-      "profit_loss": 0.0,
+      "result": "loss",
+      "profit_loss": -0.0,
       "notes": "Arsenal are 5-0-0 at home with 10 scored, 2 conceded; top of the table on 28 pts.\nCity have 1 point from their last 4 league games and lost 0-3 at home to Arsenal in August.\nCity's defence uncertain beyond Dias; Maresca under pressure ('I'm not a magician').\nRisk: Raya is training after a shoulder injury but not confirmed fit (Arteta) - Kepa would deputise.\nA lean, not a stake: form and context reads both have Arsenal ~55%, but blended confidence is 51%, under the 60% bar.\nLine pulled 23:08 UTC and re-pulled 23:10 UTC 27 Nov (DraftKings): no movement.",
       "wr_confidence": 51.0,
       "war_room_line": "Arsenal 51% / Draw 25% / Manchester City 23% (blended; raw read 55% this side)",
@@ -53038,6 +53045,13 @@
         "model": "claude-opus-5-5",
         "graded_at": "2026-11-27T23:11:56",
         "rubric_version": 5
+      },
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 2,
+        "away_score": 2,
+        "kickoff": "2026-11-29T16:30Z"
       }
     },
     {
@@ -131827,7 +131841,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "loss",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 52.0,
@@ -131935,7 +131949,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 55.96521739130435
+      "wr_confidence_initial": 55.96521739130435,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 2,
+        "away_score": 2,
+        "kickoff": "2026-11-29T16:30Z"
+      }
     }
   ],
   "ai_backtest": {
