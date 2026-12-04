@@ -1,6 +1,6 @@
 {
   "next_report_id": 108,
-  "next_pick_id": 473,
+  "next_pick_id": 474,
   "reports": [
     {
       "source": "ChatGPT",
@@ -53822,6 +53822,155 @@
         "reason": "The author gives a small quantified edge (+2.3pp blended) with sourced, dated injury notes and price limits, but the stated fair total range of 2.0-2.5 includes the line, confidence sits below the author's own bar, and the 62% own estimate rests on thin scoring averages.",
         "model": "claude-opus-5-5",
         "graded_at": "2026-12-04T23:11:39",
+        "rubric_version": 5
+      }
+    },
+    {
+      "parlay_leg_pick_ids": null,
+      "report_id": 107,
+      "category": "totals_radar",
+      "matchup": "Ipswich Town @ Leeds United",
+      "selection": "Under 2.5",
+      "odds": 120,
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "notes": "This is a lean, not a stake: confidence is under 60.\nLeeds are unbeaten in 10 at home and have not conceded more than once in 13 home games (premierleague.com MW14).\nLeeds league games average 2.15 goals.\nIpswich lose Palacios (hamstring, per the club, 4 Dec) and have won none of their last 7.\nAgainst the under: Ipswich away games have averaged 3.7 goals.\nLines pulled 2026-12-04 23:10 UTC (DraftKings, unchanged from 23:08 first pull).",
+      "wr_confidence": 48.0,
+      "war_room_line": "Total ~2.4 (Leeds xG ~1.7, Ipswich ~0.7); P(under 2.5): own 52%, market 43.4%, blended ~48%",
+      "edge": "+120 implies 45.5%; blended ~48% -> +2.3pp edge, EV +4.9%",
+      "price_discipline": "+110 or better: track\n+105 or worse: pass",
+      "espn_event_id": "401879211",
+      "bet_type": "total",
+      "bet_side": "under",
+      "bet_line": 2.5,
+      "home_team": "Leeds United",
+      "away_team": "Ipswich Town",
+      "created_at": "2026-12-04T23:11:42",
+      "id": 473,
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "LEE -225",
+        "home_spread": -1.5,
+        "home_spread_odds": 115.0,
+        "away_spread_odds": -165.0,
+        "total": 2.5,
+        "over_odds": -145.0,
+        "under_odds": 120.0,
+        "home_moneyline": -225,
+        "away_moneyline": 600,
+        "draw_moneyline": 370.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:11:46",
+      "kickoff": "2026-12-05T15:00Z",
+      "pregame_weather": {
+        "city": "Leeds",
+        "temp_c": 11.0,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 4.7,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-05T15:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 3,
+        "win_pct": 60.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 0,
+        "win_pct": 0.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 3,
+          "d": 3,
+          "l": 0,
+          "gf": 10,
+          "ga": 3
+        },
+        "away": {
+          "w": 2,
+          "d": 2,
+          "l": 3,
+          "gf": 7,
+          "ga": 8
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 2,
+          "d": 2,
+          "l": 2,
+          "gf": 8,
+          "ga": 9
+        },
+        "away": {
+          "w": 1,
+          "d": 1,
+          "l": 5,
+          "gf": 9,
+          "ga": 17
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:11:46",
+      "wr_confidence_kickoff": 48.0,
+      "wr_breakdown_kickoff": {
+        "base": 48.0,
+        "impact_scale": 0.0,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 48.0,
+      "wr_breakdown_initial": {
+        "base": 48.0,
+        "impact_scale": 0.0,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": -0.0,
+        "clv_move": -0.0,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "ai_grade": {
+        "quality": 4,
+        "verdict": "mixed",
+        "reason": "Small blended edge of 2.3pp with sourced injury and lines, but the projected 2.4 total barely sits under 2.5, the own-vs-market gap shrinks after blending, confidence is low, and the author's own counter-stat (Ipswich away games average 3.7 goals) undercuts the case, so it is a lean rather than a clear edge.",
+        "model": "claude-opus-5-5",
+        "graded_at": "2026-12-04T23:11:49",
         "rubric_version": 5
       }
     }
