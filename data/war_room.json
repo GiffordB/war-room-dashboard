@@ -1,6 +1,6 @@
 {
   "next_report_id": 108,
-  "next_pick_id": 470,
+  "next_pick_id": 471,
   "reports": [
     {
       "source": "ChatGPT",
@@ -53376,6 +53376,155 @@
         "home_score": 2,
         "away_score": 3,
         "kickoff": "2026-11-29T14:05Z"
+      }
+    },
+    {
+      "parlay_leg_pick_ids": null,
+      "report_id": 107,
+      "category": "best_bet",
+      "matchup": "Coventry City @ Manchester United",
+      "selection": "Coventry City +1.5",
+      "odds": -190,
+      "stake": 100.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "notes": "Man Utd are 19th, 1-5-7, winless in 11, and have conceded 29 (15 in 6 at home, incl. 0-4 v Brentford).\nUtd are missing Baleba, Ugarte, Sesko and Rashford (FPL Scout / PL predicted XIs, 4 Dec); Maguire is back.\nPochettino on 4 Dec: no 'magic touch' and the squad is 'not in the best mental state'.\nCoventry are poor away (1-0-5, 3 GF), so this is a handicap play, not a Coventry win play: we only need Utd not to win by 2+.\nThe -1.5 price looks rich compared with the -175 moneyline: it implies about 65% of Utd wins come by 2+ goals.\nLines pulled 2026-12-04 23:10 UTC (DraftKings, unchanged from 23:08 first pull).",
+      "wr_confidence": 70.0,
+      "war_room_line": "P(Man Utd win by 2+): own read ~21%, market's -1.5 price (devigged) ~39%, blended ~30%, so Coventry +1.5 is about 70%",
+      "edge": "-190 implies 65.5%; blended estimate ~70% -> +4.5pp edge, EV +6.8%",
+      "price_discipline": "-190 or better: $100\n-200 to -220: $50\n-225 or worse: pass",
+      "espn_event_id": "401879210",
+      "bet_type": "spread",
+      "bet_side": "away",
+      "bet_line": 1.5,
+      "home_team": "Manchester United",
+      "away_team": "Coventry City",
+      "created_at": "2026-12-04T23:11:06",
+      "id": 470,
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "MAN -175",
+        "home_spread": -1.5,
+        "home_spread_odds": 135.0,
+        "away_spread_odds": -190.0,
+        "total": 3.5,
+        "over_odds": 115.0,
+        "under_odds": -145.0,
+        "home_moneyline": -175,
+        "away_moneyline": 425,
+        "draw_moneyline": 360.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:11:10",
+      "kickoff": "2026-12-05T15:00Z",
+      "pregame_weather": {
+        "city": "Manchester",
+        "temp_c": 11.5,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 6.5,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-05T15:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 0,
+        "win_pct": 0.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 3,
+        "win_pct": 60.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 1,
+          "d": 2,
+          "l": 3,
+          "gf": 10,
+          "ga": 15
+        },
+        "away": {
+          "w": 0,
+          "d": 3,
+          "l": 4,
+          "gf": 5,
+          "ga": 14
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 4,
+          "d": 0,
+          "l": 3,
+          "gf": 12,
+          "ga": 11
+        },
+        "away": {
+          "w": 1,
+          "d": 0,
+          "l": 5,
+          "gf": 3,
+          "ga": 13
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:11:10",
+      "wr_confidence_kickoff": 70.0,
+      "wr_breakdown_kickoff": {
+        "base": 70.0,
+        "impact_scale": 0.4,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 69.33333333333333,
+      "wr_breakdown_initial": {
+        "base": 70.0,
+        "impact_scale": 0.4,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": 0.0,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": 60.0,
+        "injury_mod": 0.0,
+        "injury_gap": 0.0,
+        "home_away_mod": -0.667,
+        "home_away_gap": -8.333,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "ai_grade": {
+        "quality": 5,
+        "verdict": "mixed",
+        "reason": "The edge comes from a judgment-based 21% blended with the market's 39%, and the gap is quantified with sourced availability and price discipline, but most of the 4.5pp comes from an unmodelled personal read set against a sharp market, so it is not a rigorous edge.",
+        "model": "claude-opus-5-5",
+        "graded_at": "2026-12-04T23:11:17",
+        "rubric_version": 5
       }
     }
   ],
