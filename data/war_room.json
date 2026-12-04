@@ -1,6 +1,6 @@
 {
   "next_report_id": 108,
-  "next_pick_id": 476,
+  "next_pick_id": 477,
   "reports": [
     {
       "source": "ChatGPT",
@@ -54270,6 +54270,57 @@
         "model": "claude-opus-5-5",
         "graded_at": "2026-12-04T23:12:08",
         "rubric_version": 5
+      }
+    },
+    {
+      "parlay_leg_pick_ids": [
+        470,
+        471,
+        472
+      ],
+      "report_id": 107,
+      "category": "parlay",
+      "matchup": "3-leg: COV +1.5 / HUL +1.5 / FUL-EVE U2.5",
+      "selection": "Coventry +1.5, Hull +1.5, Fulham@Everton Under 2.5",
+      "odds": 387,
+      "stake": 10.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "notes": "All three legs are sides we back on their own (two best bets and the strongest under).\nThe legs are in three different games, so they are independent.",
+      "wr_confidence": 24.0,
+      "war_room_line": "Joint about 0.70 x 0.60 x 0.57 = 24%",
+      "edge": "Price about +387 (4.87 decimal) implies 20.5%; joint ~24% -> EV about +16%",
+      "price_discipline": null,
+      "espn_event_id": null,
+      "bet_type": null,
+      "bet_side": null,
+      "bet_line": null,
+      "home_team": null,
+      "away_team": null,
+      "created_at": "2026-12-04T23:12:12",
+      "id": 476,
+      "wr_confidence_initial": 24.0,
+      "wr_breakdown_initial": {
+        "base": 24.0,
+        "impact_scale": 0.0,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
       }
     }
   ],
