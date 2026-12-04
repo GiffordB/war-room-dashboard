@@ -55524,7 +55524,7 @@
   ],
   "next_jesse_wallet_id": 1,
   "jesse_wallet_entries": [],
-  "next_lean_id": 657,
+  "next_lean_id": 674,
   "leans": [
     {
       "id": 1,
@@ -132914,6 +132914,1995 @@
         "away_score": 2,
         "kickoff": "2026-11-29T16:30Z"
       }
+    },
+    {
+      "id": 657,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 48.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Liverpool @ Chelsea",
+      "selection": "Liverpool to Win",
+      "bet_type": "match_result",
+      "bet_side": "away",
+      "bet_line": null,
+      "odds": 105,
+      "score": 48.0,
+      "espn_event_id": "401879213",
+      "note": "Pass. Blend has CHE 28 / D 24 / LIV 48 against 48.8% implied, so no edge. Chelsea's absences (Joao Pedro, James, Lacroix, Hato) are already priced in.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "LIV +105",
+        "home_spread": 0.5,
+        "home_spread_odds": -130.0,
+        "away_spread_odds": -105.0,
+        "total": 3.5,
+        "over_odds": 125.0,
+        "under_odds": -155.0,
+        "home_moneyline": 235,
+        "away_moneyline": 105,
+        "draw_moneyline": 285.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T12:30Z",
+      "pregame_weather": {
+        "city": "London",
+        "temp_c": 9.9,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 4.0,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-05T12:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 3,
+        "win_pct": 60.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 4,
+          "d": 1,
+          "l": 2,
+          "gf": 16,
+          "ga": 13
+        },
+        "away": {
+          "w": 2,
+          "d": 0,
+          "l": 4,
+          "gf": 8,
+          "ga": 11
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 3,
+          "d": 2,
+          "l": 2,
+          "gf": 10,
+          "ga": 7
+        },
+        "away": {
+          "w": 4,
+          "d": 2,
+          "l": 0,
+          "gf": 11,
+          "ga": 5
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 50.66666666666667,
+      "wr_breakdown_kickoff": {
+        "base": 48.0,
+        "impact_scale": 0.0,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": 20.0,
+        "injury_mod": 0.0,
+        "injury_gap": 0.0,
+        "home_away_mod": 2.667,
+        "home_away_gap": 33.333,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 50.66666666666667
+    },
+    {
+      "id": 658,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 60.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Liverpool @ Chelsea",
+      "selection": "Under 3.5",
+      "bet_type": "total",
+      "bet_side": "under",
+      "bet_line": 3.5,
+      "odds": -155,
+      "score": 60.0,
+      "espn_event_id": "401879213",
+      "note": "Pass. Chelsea games average 3.7 goals; blended under is 60% vs 60.8% implied, EV -1.3%.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "LIV +105",
+        "home_spread": 0.5,
+        "home_spread_odds": -130.0,
+        "away_spread_odds": -105.0,
+        "total": 3.5,
+        "over_odds": 125.0,
+        "under_odds": -155.0,
+        "home_moneyline": 235,
+        "away_moneyline": 105,
+        "draw_moneyline": 285.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T12:30Z",
+      "pregame_weather": {
+        "city": "London",
+        "temp_c": 9.9,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 4.0,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-05T12:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 3,
+        "win_pct": 60.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 4,
+          "d": 1,
+          "l": 2,
+          "gf": 16,
+          "ga": 13
+        },
+        "away": {
+          "w": 2,
+          "d": 0,
+          "l": 4,
+          "gf": 8,
+          "ga": 11
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 3,
+          "d": 2,
+          "l": 2,
+          "gf": 10,
+          "ga": 7
+        },
+        "away": {
+          "w": 4,
+          "d": 2,
+          "l": 0,
+          "gf": 11,
+          "ga": 5
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 60.0,
+      "wr_breakdown_kickoff": {
+        "base": 60.0,
+        "impact_scale": 0.2,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": -0.0,
+        "clv_move": -0.0,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 60.0
+    },
+    {
+      "id": 659,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 70.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Hull City @ AFC Bournemouth",
+      "selection": "AFC Bournemouth to Win",
+      "bet_type": "match_result",
+      "bet_side": "home",
+      "bet_line": null,
+      "odds": -270,
+      "score": 70.0,
+      "espn_event_id": "401879216",
+      "note": "Pass. 70.6% blended vs 73% implied. McBurnie's ban is already in the price.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "BOU -270",
+        "home_spread": -1.5,
+        "home_spread_odds": 100.0,
+        "away_spread_odds": -135.0,
+        "total": 2.5,
+        "over_odds": -155.0,
+        "under_odds": 125.0,
+        "home_moneyline": -270,
+        "away_moneyline": 700,
+        "draw_moneyline": 400.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T15:00Z",
+      "pregame_weather": {
+        "city": "Bournemouth",
+        "temp_c": 11.5,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 5.8,
+        "cloud_cover_pct": 91,
+        "forecast_hour": "2026-12-05T15:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 4,
+        "win_pct": 80.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 3,
+          "d": 3,
+          "l": 1,
+          "gf": 9,
+          "ga": 4
+        },
+        "away": {
+          "w": 3,
+          "d": 1,
+          "l": 2,
+          "gf": 11,
+          "ga": 11
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 2,
+          "d": 5,
+          "l": 0,
+          "gf": 10,
+          "ga": 6
+        },
+        "away": {
+          "w": 2,
+          "d": 1,
+          "l": 3,
+          "gf": 7,
+          "ga": 8
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 72.8,
+      "wr_breakdown_kickoff": {
+        "base": 70.0,
+        "impact_scale": 0.4,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": 40.0,
+        "injury_mod": 0.0,
+        "injury_gap": 0.0,
+        "home_away_mod": 2.8,
+        "home_away_gap": 35.0,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 72.8
+    },
+    {
+      "id": 660,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 45.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Hull City @ AFC Bournemouth",
+      "selection": "Under 2.5",
+      "bet_type": "total",
+      "bet_side": "under",
+      "bet_line": 2.5,
+      "odds": 125,
+      "score": 45.0,
+      "espn_event_id": "401879216",
+      "note": "Pass. Thin: 45% blended vs 44.4% implied, EV +1.3%.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "BOU -270",
+        "home_spread": -1.5,
+        "home_spread_odds": 100.0,
+        "away_spread_odds": -135.0,
+        "total": 2.5,
+        "over_odds": -155.0,
+        "under_odds": 125.0,
+        "home_moneyline": -270,
+        "away_moneyline": 700,
+        "draw_moneyline": 400.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T15:00Z",
+      "pregame_weather": {
+        "city": "Bournemouth",
+        "temp_c": 11.5,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 5.8,
+        "cloud_cover_pct": 91,
+        "forecast_hour": "2026-12-05T15:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 4,
+        "win_pct": 80.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 3,
+          "d": 3,
+          "l": 1,
+          "gf": 9,
+          "ga": 4
+        },
+        "away": {
+          "w": 3,
+          "d": 1,
+          "l": 2,
+          "gf": 11,
+          "ga": 11
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 2,
+          "d": 5,
+          "l": 0,
+          "gf": 10,
+          "ga": 6
+        },
+        "away": {
+          "w": 2,
+          "d": 1,
+          "l": 3,
+          "gf": 7,
+          "ga": 8
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 45.0,
+      "wr_breakdown_kickoff": {
+        "base": 45.0,
+        "impact_scale": 0.0,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": -0.0,
+        "clv_move": -0.0,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 45.0
+    },
+    {
+      "id": 661,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 58.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Crystal Palace @ Aston Villa",
+      "selection": "Aston Villa to Win",
+      "bet_type": "match_result",
+      "bet_side": "home",
+      "bet_line": null,
+      "odds": -150,
+      "score": 58.0,
+      "espn_event_id": "401879215",
+      "note": "Pass. 57.8% blended vs 60% implied. Villa are draw-heavy (4-6-3) and Palace have the better H2H record (unbeaten in 5).",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "AVL -150",
+        "home_spread": -0.5,
+        "home_spread_odds": -165.0,
+        "away_spread_odds": 120.0,
+        "total": 2.5,
+        "over_odds": -170.0,
+        "under_odds": 135.0,
+        "home_moneyline": -150,
+        "away_moneyline": 390,
+        "draw_moneyline": 320.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T15:00Z",
+      "pregame_weather": {
+        "city": "Birmingham",
+        "temp_c": 10.9,
+        "precip_probability_pct": 4,
+        "precip_mm": 0.0,
+        "wind_kmh": 8.3,
+        "cloud_cover_pct": 78,
+        "forecast_hour": "2026-12-05T15:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 1,
+        "win_pct": 20.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 0,
+        "win_pct": 0.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 2,
+          "d": 3,
+          "l": 2,
+          "gf": 8,
+          "ga": 8
+        },
+        "away": {
+          "w": 2,
+          "d": 3,
+          "l": 1,
+          "gf": 10,
+          "ga": 12
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 1,
+          "d": 0,
+          "l": 5,
+          "gf": 9,
+          "ga": 16
+        },
+        "away": {
+          "w": 1,
+          "d": 1,
+          "l": 5,
+          "gf": 6,
+          "ga": 16
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 60.666666666666664,
+      "wr_breakdown_kickoff": {
+        "base": 58.0,
+        "impact_scale": 0.16,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": 20.0,
+        "injury_mod": 0.0,
+        "injury_gap": 0.0,
+        "home_away_mod": 2.667,
+        "home_away_gap": 33.333,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 60.666666666666664
+    },
+    {
+      "id": 662,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 60.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Crystal Palace @ Aston Villa",
+      "selection": "Over 2.5",
+      "bet_type": "total",
+      "bet_side": "over",
+      "bet_line": 2.5,
+      "odds": -170,
+      "score": 60.0,
+      "espn_event_id": "401879215",
+      "note": "Pass. Palace games average 3.6 goals, but 60.8% blended vs 63% implied.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "AVL -150",
+        "home_spread": -0.5,
+        "home_spread_odds": -165.0,
+        "away_spread_odds": 120.0,
+        "total": 2.5,
+        "over_odds": -170.0,
+        "under_odds": 135.0,
+        "home_moneyline": -150,
+        "away_moneyline": 390,
+        "draw_moneyline": 320.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T15:00Z",
+      "pregame_weather": {
+        "city": "Birmingham",
+        "temp_c": 10.9,
+        "precip_probability_pct": 4,
+        "precip_mm": 0.0,
+        "wind_kmh": 8.3,
+        "cloud_cover_pct": 78,
+        "forecast_hour": "2026-12-05T15:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 1,
+        "win_pct": 20.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 0,
+        "win_pct": 0.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 2,
+          "d": 3,
+          "l": 2,
+          "gf": 8,
+          "ga": 8
+        },
+        "away": {
+          "w": 2,
+          "d": 3,
+          "l": 1,
+          "gf": 10,
+          "ga": 12
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 1,
+          "d": 0,
+          "l": 5,
+          "gf": 9,
+          "ga": 16
+        },
+        "away": {
+          "w": 1,
+          "d": 1,
+          "l": 5,
+          "gf": 6,
+          "ga": 16
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 60.0,
+      "wr_breakdown_kickoff": {
+        "base": 60.0,
+        "impact_scale": 0.2,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": 0.0,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 60.0
+    },
+    {
+      "id": 663,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 64.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Ipswich Town @ Leeds United",
+      "selection": "Leeds United to Win",
+      "bet_type": "match_result",
+      "bet_side": "home",
+      "bet_line": null,
+      "odds": -225,
+      "score": 64.0,
+      "espn_event_id": "401879211",
+      "note": "Pass. 64.5% blended vs 69.2% implied. Leeds draw a lot at home (3-3-0).",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "LEE -225",
+        "home_spread": -1.5,
+        "home_spread_odds": 115.0,
+        "away_spread_odds": -165.0,
+        "total": 2.5,
+        "over_odds": -145.0,
+        "under_odds": 120.0,
+        "home_moneyline": -225,
+        "away_moneyline": 600,
+        "draw_moneyline": 370.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T15:00Z",
+      "pregame_weather": {
+        "city": "Leeds",
+        "temp_c": 11.0,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 4.7,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-05T15:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 3,
+        "win_pct": 60.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 0,
+        "win_pct": 0.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 3,
+          "d": 3,
+          "l": 0,
+          "gf": 10,
+          "ga": 3
+        },
+        "away": {
+          "w": 2,
+          "d": 2,
+          "l": 3,
+          "gf": 7,
+          "ga": 8
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 2,
+          "d": 2,
+          "l": 2,
+          "gf": 8,
+          "ga": 9
+        },
+        "away": {
+          "w": 1,
+          "d": 1,
+          "l": 5,
+          "gf": 9,
+          "ga": 17
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 67.6,
+      "wr_breakdown_kickoff": {
+        "base": 64.0,
+        "impact_scale": 0.28,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": 60.0,
+        "injury_mod": 0.0,
+        "injury_gap": 0.0,
+        "home_away_mod": 3.6,
+        "home_away_gap": 83.333,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 67.6
+    },
+    {
+      "id": 664,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 63.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Ipswich Town @ Leeds United",
+      "selection": "Ipswich Town +1.5",
+      "bet_type": "spread",
+      "bet_side": "away",
+      "bet_line": 1.5,
+      "odds": -165,
+      "score": 63.0,
+      "espn_event_id": "401879211",
+      "note": "Near-miss. 63% blended vs 62.3% implied, EV +1.2%, below the 2% bar.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "LEE -225",
+        "home_spread": -1.5,
+        "home_spread_odds": 115.0,
+        "away_spread_odds": -165.0,
+        "total": 2.5,
+        "over_odds": -145.0,
+        "under_odds": 120.0,
+        "home_moneyline": -225,
+        "away_moneyline": 600,
+        "draw_moneyline": 370.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T15:00Z",
+      "pregame_weather": {
+        "city": "Leeds",
+        "temp_c": 11.0,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 4.7,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-05T15:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 3,
+        "win_pct": 60.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 0,
+        "win_pct": 0.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 3,
+          "d": 3,
+          "l": 0,
+          "gf": 10,
+          "ga": 3
+        },
+        "away": {
+          "w": 2,
+          "d": 2,
+          "l": 3,
+          "gf": 7,
+          "ga": 8
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 2,
+          "d": 2,
+          "l": 2,
+          "gf": 8,
+          "ga": 9
+        },
+        "away": {
+          "w": 1,
+          "d": 1,
+          "l": 5,
+          "gf": 9,
+          "ga": 17
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 59.4,
+      "wr_breakdown_kickoff": {
+        "base": 63.0,
+        "impact_scale": 0.26,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": 0.0,
+        "weather_mod": 0.0,
+        "form_mod": -0.0,
+        "form_gap": -60.0,
+        "injury_mod": 0.0,
+        "injury_gap": 0.0,
+        "home_away_mod": -3.6,
+        "home_away_gap": -83.333,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 59.4
+    },
+    {
+      "id": 665,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 60.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Coventry City @ Manchester United",
+      "selection": "Under 3.5",
+      "bet_type": "total",
+      "bet_side": "under",
+      "bet_line": 3.5,
+      "odds": -145,
+      "score": 60.0,
+      "espn_event_id": "401879210",
+      "note": "Near-miss. 60% confidence but EV only +1.4%.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "MAN -175",
+        "home_spread": -1.5,
+        "home_spread_odds": 135.0,
+        "away_spread_odds": -190.0,
+        "total": 3.5,
+        "over_odds": 115.0,
+        "under_odds": -145.0,
+        "home_moneyline": -175,
+        "away_moneyline": 425,
+        "draw_moneyline": 360.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T15:00Z",
+      "pregame_weather": {
+        "city": "Manchester",
+        "temp_c": 11.5,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 6.5,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-05T15:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 0,
+        "win_pct": 0.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 3,
+        "win_pct": 60.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 1,
+          "d": 2,
+          "l": 3,
+          "gf": 10,
+          "ga": 15
+        },
+        "away": {
+          "w": 0,
+          "d": 3,
+          "l": 4,
+          "gf": 5,
+          "ga": 14
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 4,
+          "d": 0,
+          "l": 3,
+          "gf": 12,
+          "ga": 11
+        },
+        "away": {
+          "w": 1,
+          "d": 0,
+          "l": 5,
+          "gf": 3,
+          "ga": 13
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 60.0,
+      "wr_breakdown_kickoff": {
+        "base": 60.0,
+        "impact_scale": 0.2,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": -0.0,
+        "clv_move": -0.0,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 60.0
+    },
+    {
+      "id": 666,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 41.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Brighton & Hove Albion @ Nottingham Forest",
+      "selection": "Brighton to Win",
+      "bet_type": "match_result",
+      "bet_side": "away",
+      "bet_line": null,
+      "odds": 140,
+      "score": 41.0,
+      "espn_event_id": "401878747",
+      "note": "Pass. 41% blended vs 41.7% implied. Brighton have not scored in 3 games and are missing Dunk and Mitoma; Forest are missing Delap.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "BHA +140",
+        "home_spread": 0.5,
+        "home_spread_odds": -175.0,
+        "away_spread_odds": 125.0,
+        "total": 2.5,
+        "over_odds": -120.0,
+        "under_odds": -105.0,
+        "home_moneyline": 200,
+        "away_moneyline": 140,
+        "draw_moneyline": 240.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T17:30Z",
+      "pregame_weather": {
+        "city": "Nottingham",
+        "temp_c": 10.0,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 5.0,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-05T17:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 2,
+          "d": 1,
+          "l": 3,
+          "gf": 6,
+          "ga": 6
+        },
+        "away": {
+          "w": 1,
+          "d": 3,
+          "l": 3,
+          "gf": 7,
+          "ga": 12
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 4,
+          "d": 1,
+          "l": 1,
+          "gf": 15,
+          "ga": 2
+        },
+        "away": {
+          "w": 3,
+          "d": 1,
+          "l": 3,
+          "gf": 11,
+          "ga": 8
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 42.0,
+      "wr_breakdown_kickoff": {
+        "base": 41.0,
+        "impact_scale": 0.0,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": 0.0,
+        "injury_mod": 0.0,
+        "injury_gap": 0.0,
+        "home_away_mod": 1.0,
+        "home_away_gap": 10.0,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 42.0
+    },
+    {
+      "id": 667,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 52.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Brighton & Hove Albion @ Nottingham Forest",
+      "selection": "Under 2.5",
+      "bet_type": "total",
+      "bet_side": "under",
+      "bet_line": 2.5,
+      "odds": -105,
+      "score": 52.0,
+      "espn_event_id": "401878747",
+      "note": "Best near-miss. 52% blended vs 51.2% implied, EV +1.9%; misses both bars.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "BHA +140",
+        "home_spread": 0.5,
+        "home_spread_odds": -175.0,
+        "away_spread_odds": 125.0,
+        "total": 2.5,
+        "over_odds": -120.0,
+        "under_odds": -105.0,
+        "home_moneyline": 200,
+        "away_moneyline": 140,
+        "draw_moneyline": 240.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T17:30Z",
+      "pregame_weather": {
+        "city": "Nottingham",
+        "temp_c": 10.0,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 5.0,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-05T17:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 2,
+          "d": 1,
+          "l": 3,
+          "gf": 6,
+          "ga": 6
+        },
+        "away": {
+          "w": 1,
+          "d": 3,
+          "l": 3,
+          "gf": 7,
+          "ga": 12
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 4,
+          "d": 1,
+          "l": 1,
+          "gf": 15,
+          "ga": 2
+        },
+        "away": {
+          "w": 3,
+          "d": 1,
+          "l": 3,
+          "gf": 11,
+          "ga": 8
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 52.0,
+      "wr_breakdown_kickoff": {
+        "base": 52.0,
+        "impact_scale": 0.04,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": -0.0,
+        "clv_move": -0.0,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 52.0
+    },
+    {
+      "id": 668,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 31.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Manchester City @ Brentford",
+      "selection": "Brentford to Win",
+      "bet_type": "match_result",
+      "bet_side": "home",
+      "bet_line": null,
+      "odds": 225,
+      "score": 31.0,
+      "espn_event_id": "401879214",
+      "note": "Pass. 31.2% vs 30.8% implied, EV +1.4%. Brentford have lost 1 of their last 12 at home, and Thiago is back.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "MNC +105",
+        "home_spread": 0.5,
+        "home_spread_odds": -135.0,
+        "away_spread_odds": -105.0,
+        "total": 3.5,
+        "over_odds": 130.0,
+        "under_odds": -165.0,
+        "home_moneyline": 225,
+        "away_moneyline": 105,
+        "draw_moneyline": 295.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T20:00Z",
+      "pregame_weather": {
+        "city": "Brentford",
+        "temp_c": 2.8,
+        "precip_probability_pct": 10,
+        "precip_mm": 0.0,
+        "wind_kmh": 8.0,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-05T20:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 3,
+        "win_pct": 60.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 1,
+        "win_pct": 20.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 4,
+          "d": 2,
+          "l": 1,
+          "gf": 15,
+          "ga": 4
+        },
+        "away": {
+          "w": 1,
+          "d": 4,
+          "l": 1,
+          "gf": 10,
+          "ga": 8
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 5,
+          "d": 1,
+          "l": 1,
+          "gf": 14,
+          "ga": 8
+        },
+        "away": {
+          "w": 3,
+          "d": 1,
+          "l": 2,
+          "gf": 12,
+          "ga": 8
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 33.0,
+      "wr_breakdown_kickoff": {
+        "base": 31.0,
+        "impact_scale": 0.0,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": 40.0,
+        "injury_mod": 0.0,
+        "injury_gap": 0.0,
+        "home_away_mod": 2.0,
+        "home_away_gap": 20.0,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 33.0
+    },
+    {
+      "id": 669,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 62.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Manchester City @ Brentford",
+      "selection": "Under 3.5",
+      "bet_type": "total",
+      "bet_side": "under",
+      "bet_line": 3.5,
+      "odds": -165,
+      "score": 62.0,
+      "espn_event_id": "401879214",
+      "note": "Pass. 62.5% vs 62.3% implied, so no edge (cold, 3\u00b0C).",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "MNC +105",
+        "home_spread": 0.5,
+        "home_spread_odds": -135.0,
+        "away_spread_odds": -105.0,
+        "total": 3.5,
+        "over_odds": 130.0,
+        "under_odds": -165.0,
+        "home_moneyline": 225,
+        "away_moneyline": 105,
+        "draw_moneyline": 295.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-05T20:00Z",
+      "pregame_weather": {
+        "city": "Brentford",
+        "temp_c": 2.8,
+        "precip_probability_pct": 10,
+        "precip_mm": 0.0,
+        "wind_kmh": 8.0,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-05T20:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 3,
+        "win_pct": 60.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 1,
+        "win_pct": 20.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 4,
+          "d": 2,
+          "l": 1,
+          "gf": 15,
+          "ga": 4
+        },
+        "away": {
+          "w": 1,
+          "d": 4,
+          "l": 1,
+          "gf": 10,
+          "ga": 8
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 5,
+          "d": 1,
+          "l": 1,
+          "gf": 14,
+          "ga": 8
+        },
+        "away": {
+          "w": 3,
+          "d": 1,
+          "l": 2,
+          "gf": 12,
+          "ga": 8
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 62.0,
+      "wr_breakdown_kickoff": {
+        "base": 62.0,
+        "impact_scale": 0.24,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": -0.0,
+        "clv_move": -0.0,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 62.0
+    },
+    {
+      "id": 670,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 41.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Fulham @ Everton",
+      "selection": "Everton to Win",
+      "bet_type": "match_result",
+      "bet_side": "home",
+      "bet_line": null,
+      "odds": 135,
+      "score": 41.0,
+      "espn_event_id": "401879212",
+      "note": "Pass. 41.3% vs 42.6% implied.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "EVE +135",
+        "home_spread": -0.5,
+        "home_spread_odds": 125.0,
+        "away_spread_odds": -175.0,
+        "total": 2.5,
+        "over_odds": -105.0,
+        "under_odds": -120.0,
+        "home_moneyline": 135,
+        "away_moneyline": 205,
+        "draw_moneyline": 240.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-06T14:00Z",
+      "pregame_weather": {
+        "city": "Liverpool",
+        "temp_c": 10.4,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 11.2,
+        "cloud_cover_pct": 100,
+        "forecast_hour": "2026-12-06T14:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 0,
+        "win_pct": 0.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 3,
+          "d": 2,
+          "l": 1,
+          "gf": 9,
+          "ga": 6
+        },
+        "away": {
+          "w": 1,
+          "d": 3,
+          "l": 3,
+          "gf": 5,
+          "ga": 11
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 1,
+          "d": 2,
+          "l": 3,
+          "gf": 8,
+          "ga": 10
+        },
+        "away": {
+          "w": 1,
+          "d": 4,
+          "l": 2,
+          "gf": 5,
+          "ga": 6
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 43.5,
+      "wr_breakdown_kickoff": {
+        "base": 41.0,
+        "impact_scale": 0.0,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": 40.0,
+        "injury_mod": 0.0,
+        "injury_gap": 0.0,
+        "home_away_mod": 2.5,
+        "home_away_gap": 41.667,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 43.5
+    },
+    {
+      "id": 671,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 55.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Sunderland @ Newcastle United",
+      "selection": "Newcastle United to Win",
+      "bet_type": "match_result",
+      "bet_side": "home",
+      "bet_line": null,
+      "odds": -125,
+      "score": 55.0,
+      "espn_event_id": "401878748",
+      "note": "Pass. 54.6% vs 55.6% implied. Newcastle have lost 8 of their last 9 derbies; Sunderland are missing Meunier (banned) and Le Fee, and Mukiele is a doubt.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "NEW -125",
+        "home_spread": -0.5,
+        "home_spread_odds": -135.0,
+        "away_spread_odds": 100.0,
+        "total": 2.5,
+        "over_odds": -115.0,
+        "under_odds": -110.0,
+        "home_moneyline": -125,
+        "away_moneyline": 350,
+        "draw_moneyline": 275.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-06T14:00Z",
+      "pregame_weather": {
+        "city": "Newcastle upon Tyne",
+        "temp_c": 7.2,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 4.0,
+        "cloud_cover_pct": 99,
+        "forecast_hour": "2026-12-06T14:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 1,
+        "win_pct": 20.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 2,
+          "d": 3,
+          "l": 2,
+          "gf": 10,
+          "ga": 10
+        },
+        "away": {
+          "w": 3,
+          "d": 1,
+          "l": 2,
+          "gf": 8,
+          "ga": 9
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 2,
+          "d": 1,
+          "l": 3,
+          "gf": 2,
+          "ga": 6
+        },
+        "away": {
+          "w": 0,
+          "d": 2,
+          "l": 5,
+          "gf": 7,
+          "ga": 15
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 59.0,
+      "wr_breakdown_kickoff": {
+        "base": 55.0,
+        "impact_scale": 0.1,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": 20.0,
+        "injury_mod": 0.0,
+        "injury_gap": 0.0,
+        "home_away_mod": 4.0,
+        "home_away_gap": 50.0,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 59.0
+    },
+    {
+      "id": 672,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 53.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Sunderland @ Newcastle United",
+      "selection": "Under 2.5",
+      "bet_type": "total",
+      "bet_side": "under",
+      "bet_line": 2.5,
+      "odds": -110,
+      "score": 53.0,
+      "espn_event_id": "401878748",
+      "note": "Pass. 52.8% vs 52.4% implied, so no edge.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "NEW -125",
+        "home_spread": -0.5,
+        "home_spread_odds": -135.0,
+        "away_spread_odds": 100.0,
+        "total": 2.5,
+        "over_odds": -115.0,
+        "under_odds": -110.0,
+        "home_moneyline": -125,
+        "away_moneyline": 350,
+        "draw_moneyline": 275.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-06T14:00Z",
+      "pregame_weather": {
+        "city": "Newcastle upon Tyne",
+        "temp_c": 7.2,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 4.0,
+        "cloud_cover_pct": 99,
+        "forecast_hour": "2026-12-06T14:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 1,
+        "win_pct": 20.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 2,
+          "d": 3,
+          "l": 2,
+          "gf": 10,
+          "ga": 10
+        },
+        "away": {
+          "w": 3,
+          "d": 1,
+          "l": 2,
+          "gf": 8,
+          "ga": 9
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 2,
+          "d": 1,
+          "l": 3,
+          "gf": 2,
+          "ga": 6
+        },
+        "away": {
+          "w": 0,
+          "d": 2,
+          "l": 5,
+          "gf": 7,
+          "ga": 15
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 53.0,
+      "wr_breakdown_kickoff": {
+        "base": 53.0,
+        "impact_scale": 0.06,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": -0.0,
+        "clv_move": -0.0,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 53.0
+    },
+    {
+      "id": 673,
+      "report_id": 107,
+      "source": "Claude - GB",
+      "league": "EPL",
+      "category": "lean",
+      "stake": 0.0,
+      "result": "pending",
+      "profit_loss": 0.0,
+      "parlay_leg_pick_ids": null,
+      "wr_confidence": 47.0,
+      "created_at": "2026-12-04T23:12:41",
+      "matchup": "Arsenal @ Tottenham Hotspur",
+      "selection": "Arsenal to Win",
+      "bet_type": "match_result",
+      "bet_side": "away",
+      "bet_line": null,
+      "odds": -105,
+      "score": 47.0,
+      "espn_event_id": "401879209",
+      "note": "Fade. 47% blended vs 51.2% implied. Saka and Zubimendi are out and Rice is doubtful.",
+      "pregame_odds": {
+        "provider": "DraftKings",
+        "spread_details": "ARS -105",
+        "home_spread": 0.5,
+        "home_spread_odds": -120.0,
+        "away_spread_odds": -115.0,
+        "total": 2.5,
+        "over_odds": -110.0,
+        "under_odds": -110.0,
+        "home_moneyline": 295,
+        "away_moneyline": -105,
+        "draw_moneyline": 255.0
+      },
+      "pregame_odds_captured_at": "2026-12-04T23:12:53",
+      "kickoff": "2026-12-06T16:30Z",
+      "pregame_weather": {
+        "city": "London",
+        "temp_c": 10.4,
+        "precip_probability_pct": 0,
+        "precip_mm": 0.0,
+        "wind_kmh": 7.6,
+        "cloud_cover_pct": 98,
+        "forecast_hour": "2026-12-06T16:00"
+      },
+      "pregame_home_form": {
+        "played": 5,
+        "wins": 3,
+        "win_pct": 60.0,
+        "quality_wins": 0
+      },
+      "pregame_away_form": {
+        "played": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "quality_wins": 0
+      },
+      "pregame_home_injuries": 0.0,
+      "pregame_away_injuries": 0.0,
+      "pregame_home_split": {
+        "home": {
+          "w": 3,
+          "d": 2,
+          "l": 2,
+          "gf": 10,
+          "ga": 7
+        },
+        "away": {
+          "w": 2,
+          "d": 2,
+          "l": 2,
+          "gf": 5,
+          "ga": 5
+        }
+      },
+      "pregame_away_split": {
+        "home": {
+          "w": 5,
+          "d": 1,
+          "l": 0,
+          "gf": 12,
+          "ga": 4
+        },
+        "away": {
+          "w": 4,
+          "d": 2,
+          "l": 1,
+          "gf": 8,
+          "ga": 6
+        }
+      },
+      "pregame_intel_captured_at": "2026-12-04T23:12:53",
+      "wr_confidence_kickoff": 49.0,
+      "wr_breakdown_kickoff": {
+        "base": 47.0,
+        "impact_scale": 0.0,
+        "record_mod": 0.0,
+        "record_win_pct": 50.0,
+        "record_settled": 46,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": -0.0,
+        "form_gap": -20.0,
+        "injury_mod": 0.0,
+        "injury_gap": 0.0,
+        "home_away_mod": 2.0,
+        "home_away_gap": 20.0,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      },
+      "wr_confidence_initial": 49.0
     }
   ],
   "ai_backtest": {
