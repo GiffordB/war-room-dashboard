@@ -53386,8 +53386,8 @@
       "selection": "Coventry City +1.5",
       "odds": -190,
       "stake": 100.0,
-      "result": "pending",
-      "profit_loss": 0.0,
+      "result": "loss",
+      "profit_loss": -100.0,
       "notes": "Man Utd are 19th, 1-5-7, winless in 11, and have conceded 29 (15 in 6 at home, incl. 0-4 v Brentford).\nUtd are missing Baleba, Ugarte, Sesko and Rashford (FPL Scout / PL predicted XIs, 4 Dec); Maguire is back.\nPochettino on 4 Dec: no 'magic touch' and the squad is 'not in the best mental state'.\nCoventry are poor away (1-0-5, 3 GF), so this is a handicap play, not a Coventry win play: we only need Utd not to win by 2+.\nThe -1.5 price looks rich compared with the -175 moneyline: it implies about 65% of Utd wins come by 2+ goals.\nLines pulled 2026-12-04 23:10 UTC (DraftKings, unchanged from 23:08 first pull).",
       "wr_confidence": 70.0,
       "war_room_line": "P(Man Utd win by 2+): own read ~21%, market's -1.5 price (devigged) ~39%, blended ~30%, so Coventry +1.5 is about 70%",
@@ -53525,6 +53525,13 @@
         "model": "claude-opus-5-5",
         "graded_at": "2026-12-04T23:11:17",
         "rubric_version": 5
+      },
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 3,
+        "away_score": 1,
+        "kickoff": "2026-12-05T16:35Z"
       }
     },
     {
@@ -53535,8 +53542,8 @@
       "selection": "Hull City +1.5",
       "odds": -135,
       "stake": 50.0,
-      "result": "pending",
-      "profit_loss": 0.0,
+      "result": "win",
+      "profit_loss": 37.03703703703704,
       "notes": "Bournemouth have been strong but low-scoring at home: 3-3-1, 9 GF / 4 GA in 7, so home wins have tended to be narrow.\nTheir 11-game winning run ended 0-0 v Brighton midweek.\nAgainst Hull: Oli McBurnie is suspended (5 yellows) and is 53% of their goal involvements (premierleague.com MW14 preview), and Jakirovic says 'We will rotate 100 per cent'.\nThose Hull negatives are why confidence is held at 60 and not higher.\nThe -1.5 at +100 is short for a -270 favourite, so the +1.5 is being priced cheaply.\nLines pulled 2026-12-04 23:10 UTC (DraftKings, unchanged from 23:08 first pull).",
       "wr_confidence": 60.0,
       "war_room_line": "P(Bournemouth win by 2+): own read ~33%, market (devigged -1.5 price) ~47%, blended ~40%, so Hull +1.5 is about 60%",
@@ -53674,6 +53681,13 @@
         "model": "claude-opus-5-5",
         "graded_at": "2026-12-04T23:11:28",
         "rubric_version": 5
+      },
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 0,
+        "away_score": 2,
+        "kickoff": "2026-12-05T15:00Z"
       }
     },
     {
@@ -53712,14 +53726,14 @@
         "away_moneyline": 205,
         "draw_moneyline": 240.0
       },
-      "pregame_odds_captured_at": "2026-12-05T16:13:08",
+      "pregame_odds_captured_at": "2026-12-05T22:58:12",
       "kickoff": "2026-12-06T14:00Z",
       "pregame_weather": {
         "city": "Liverpool",
-        "temp_c": 10.4,
+        "temp_c": 10.5,
         "precip_probability_pct": 2,
         "precip_mm": 0.0,
-        "wind_kmh": 9.7,
+        "wind_kmh": 6.8,
         "cloud_cover_pct": 100,
         "forecast_hour": "2026-12-06T14:00"
       },
@@ -53769,14 +53783,14 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-12-05T16:13:08",
-      "wr_confidence_kickoff": 57.0,
+      "pregame_intel_captured_at": "2026-12-05T22:58:12",
+      "wr_confidence_kickoff": 56.85263157894737,
       "wr_breakdown_kickoff": {
         "base": 57.0,
         "impact_scale": 0.14,
-        "record_mod": 0.0,
-        "record_win_pct": 50.0,
-        "record_settled": 46,
+        "record_mod": -0.147,
+        "record_win_pct": 47.059,
+        "record_settled": 51,
         "agree_mod": 0.0,
         "conflict_mod": 0.0,
         "clv_mod": -0.0,
@@ -53833,8 +53847,8 @@
       "selection": "Under 2.5",
       "odds": 120,
       "stake": 0.0,
-      "result": "pending",
-      "profit_loss": 0.0,
+      "result": "loss",
+      "profit_loss": -0.0,
       "notes": "This is a lean, not a stake: confidence is under 60.\nLeeds are unbeaten in 10 at home and have not conceded more than once in 13 home games (premierleague.com MW14).\nLeeds league games average 2.15 goals.\nIpswich lose Palacios (hamstring, per the club, 4 Dec) and have won none of their last 7.\nAgainst the under: Ipswich away games have averaged 3.7 goals.\nLines pulled 2026-12-04 23:10 UTC (DraftKings, unchanged from 23:08 first pull).",
       "wr_confidence": 48.0,
       "war_room_line": "Total ~2.4 (Leeds xG ~1.7, Ipswich ~0.7); P(under 2.5): own 52%, market 43.4%, blended ~48%",
@@ -53972,6 +53986,13 @@
         "model": "claude-opus-5-5",
         "graded_at": "2026-12-04T23:11:49",
         "rubric_version": 5
+      },
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 2,
+        "away_score": 1,
+        "kickoff": "2026-12-05T15:00Z"
       }
     },
     {
@@ -54001,7 +54022,7 @@
         "provider": "DraftKings",
         "spread_details": "ARS -105",
         "home_spread": 0.5,
-        "home_spread_odds": -120.0,
+        "home_spread_odds": -125.0,
         "away_spread_odds": -115.0,
         "total": 2.5,
         "over_odds": -110.0,
@@ -54010,14 +54031,14 @@
         "away_moneyline": -105,
         "draw_moneyline": 255.0
       },
-      "pregame_odds_captured_at": "2026-12-05T16:13:08",
+      "pregame_odds_captured_at": "2026-12-05T22:58:12",
       "kickoff": "2026-12-06T16:30Z",
       "pregame_weather": {
         "city": "London",
-        "temp_c": 10.3,
+        "temp_c": 9.7,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 6.8,
+        "wind_kmh": 7.2,
         "cloud_cover_pct": 100,
         "forecast_hour": "2026-12-06T16:00"
       },
@@ -54067,14 +54088,14 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-12-05T16:13:08",
-      "wr_confidence_kickoff": 54.0,
+      "pregame_intel_captured_at": "2026-12-05T22:58:12",
+      "wr_confidence_kickoff": 53.915789473684214,
       "wr_breakdown_kickoff": {
         "base": 54.0,
         "impact_scale": 0.08,
-        "record_mod": 0.0,
-        "record_win_pct": 50.0,
-        "record_settled": 46,
+        "record_mod": -0.084,
+        "record_win_pct": 47.059,
+        "record_settled": 51,
         "agree_mod": 0.0,
         "conflict_mod": 0.0,
         "clv_mod": -0.0,
@@ -54131,8 +54152,8 @@
       "selection": "Coventry City to Win",
       "odds": 425,
       "stake": 0.0,
-      "result": "pending",
-      "profit_loss": 0.0,
+      "result": "loss",
+      "profit_loss": -0.0,
       "notes": "Tracked, no stake: positive EV, but confidence is far below the 60 bar.\nWe think the market is pricing Man Utd on reputation; their form is 1-5-7 and the injury list is long.\nCoventry's away record (1-0-5) is the reason this is not staked.",
       "wr_confidence": 22.0,
       "war_room_line": "Man Utd 55.5% / Draw 22.9% / Coventry 21.6% (blended; own read 50/25/25)",
@@ -54270,6 +54291,13 @@
         "model": "claude-opus-5-5",
         "graded_at": "2026-12-04T23:12:08",
         "rubric_version": 5
+      },
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 3,
+        "away_score": 1,
+        "kickoff": "2026-12-05T16:35Z"
       }
     },
     {
@@ -54284,8 +54312,8 @@
       "selection": "Coventry +1.5, Hull +1.5, Fulham@Everton Under 2.5",
       "odds": 387,
       "stake": 10.0,
-      "result": "pending",
-      "profit_loss": 0.0,
+      "result": "loss",
+      "profit_loss": -10.0,
       "notes": "All three legs are sides we back on their own (two best bets and the strongest under).\nThe legs are in three different games, so they are independent.",
       "wr_confidence": 24.0,
       "war_room_line": "Joint about 0.70 x 0.60 x 0.57 = 24%",
@@ -54322,7 +54350,29 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "kickoff": "2026-12-06T14:00Z"
+      "kickoff": "2026-12-06T14:00Z",
+      "wr_breakdown_reconstructed": {
+        "base": 24.0,
+        "impact_scale": 0.0,
+        "record_mod": -0.0,
+        "record_win_pct": 47.059,
+        "record_settled": 51,
+        "agree_mod": 0.0,
+        "conflict_mod": 0.0,
+        "clv_mod": 0.0,
+        "clv_move": null,
+        "weather_mod": 0.0,
+        "form_mod": 0.0,
+        "form_gap": null,
+        "injury_mod": 0.0,
+        "injury_gap": null,
+        "home_away_mod": 0.0,
+        "home_away_gap": null,
+        "quality_win_mod": 0.0,
+        "quality_win_gap": null,
+        "agreeing": 0,
+        "opposing": 0
+      }
     }
   ],
   "next_wallet_id": 72,
@@ -133171,7 +133221,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "loss",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 70.0,
@@ -133279,7 +133329,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 72.8
+      "wr_confidence_initial": 72.8,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 0,
+        "away_score": 2,
+        "kickoff": "2026-12-05T15:00Z"
+      }
     },
     {
       "id": 660,
@@ -133288,7 +133345,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "win",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 45.0,
@@ -133396,7 +133453,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 45.0
+      "wr_confidence_initial": 45.0,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 0,
+        "away_score": 2,
+        "kickoff": "2026-12-05T15:00Z"
+      }
     },
     {
       "id": 661,
@@ -133405,7 +133469,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "loss",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 58.0,
@@ -133513,7 +133577,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 60.666666666666664
+      "wr_confidence_initial": 60.666666666666664,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 3,
+        "away_score": 3,
+        "kickoff": "2026-12-05T15:00Z"
+      }
     },
     {
       "id": 662,
@@ -133522,7 +133593,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "win",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 60.0,
@@ -133630,7 +133701,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 60.0
+      "wr_confidence_initial": 60.0,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 3,
+        "away_score": 3,
+        "kickoff": "2026-12-05T15:00Z"
+      }
     },
     {
       "id": 663,
@@ -133639,7 +133717,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "win",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 64.0,
@@ -133747,7 +133825,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 67.6
+      "wr_confidence_initial": 67.6,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 2,
+        "away_score": 1,
+        "kickoff": "2026-12-05T15:00Z"
+      }
     },
     {
       "id": 664,
@@ -133756,7 +133841,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "win",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 63.0,
@@ -133864,7 +133949,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 59.4
+      "wr_confidence_initial": 59.4,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 2,
+        "away_score": 1,
+        "kickoff": "2026-12-05T15:00Z"
+      }
     },
     {
       "id": 665,
@@ -133873,7 +133965,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "loss",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 60.0,
@@ -133981,7 +134073,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 60.0
+      "wr_confidence_initial": 60.0,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 3,
+        "away_score": 1,
+        "kickoff": "2026-12-05T16:35Z"
+      }
     },
     {
       "id": 666,
@@ -133990,7 +134089,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "loss",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 41.0,
@@ -134098,7 +134197,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 42.0
+      "wr_confidence_initial": 42.0,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 0,
+        "away_score": 0,
+        "kickoff": "2026-12-05T17:30Z"
+      }
     },
     {
       "id": 667,
@@ -134107,7 +134213,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "win",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 52.0,
@@ -134215,7 +134321,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 52.0
+      "wr_confidence_initial": 52.0,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 0,
+        "away_score": 0,
+        "kickoff": "2026-12-05T17:30Z"
+      }
     },
     {
       "id": 668,
@@ -134224,7 +134337,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "loss",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 31.0,
@@ -134332,7 +134445,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 33.0
+      "wr_confidence_initial": 33.0,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 1,
+        "away_score": 1,
+        "kickoff": "2026-12-05T20:00Z"
+      }
     },
     {
       "id": 669,
@@ -134341,7 +134461,7 @@
       "league": "EPL",
       "category": "lean",
       "stake": 0.0,
-      "result": "pending",
+      "result": "win",
       "profit_loss": 0.0,
       "parlay_leg_pick_ids": null,
       "wr_confidence": 62.0,
@@ -134449,7 +134569,14 @@
         "agreeing": 0,
         "opposing": 0
       },
-      "wr_confidence_initial": 62.0
+      "wr_confidence_initial": 62.0,
+      "final_score": {
+        "completed": true,
+        "state": "post",
+        "home_score": 1,
+        "away_score": 1,
+        "kickoff": "2026-12-05T20:00Z"
+      }
     },
     {
       "id": 670,
@@ -134485,14 +134612,14 @@
         "away_moneyline": 205,
         "draw_moneyline": 240.0
       },
-      "pregame_odds_captured_at": "2026-12-05T16:13:08",
+      "pregame_odds_captured_at": "2026-12-05T22:58:12",
       "kickoff": "2026-12-06T14:00Z",
       "pregame_weather": {
         "city": "Liverpool",
-        "temp_c": 10.4,
+        "temp_c": 10.5,
         "precip_probability_pct": 2,
         "precip_mm": 0.0,
-        "wind_kmh": 9.7,
+        "wind_kmh": 6.8,
         "cloud_cover_pct": 100,
         "forecast_hour": "2026-12-06T14:00"
       },
@@ -134542,14 +134669,14 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-12-05T16:13:08",
+      "pregame_intel_captured_at": "2026-12-05T22:58:12",
       "wr_confidence_kickoff": 43.5,
       "wr_breakdown_kickoff": {
         "base": 41.0,
         "impact_scale": 0.0,
-        "record_mod": 0.0,
-        "record_win_pct": 50.0,
-        "record_settled": 46,
+        "record_mod": -0.0,
+        "record_win_pct": 47.059,
+        "record_settled": 51,
         "agree_mod": 0.0,
         "conflict_mod": 0.0,
         "clv_mod": 0.0,
@@ -134591,26 +134718,26 @@
       "note": "Pass. 54.6% vs 55.6% implied. Newcastle have lost 8 of their last 9 derbies; Sunderland are missing Meunier (banned) and Le Fee, and Mukiele is a doubt.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "NEW -125",
+        "spread_details": "NEW -120",
         "home_spread": -0.5,
         "home_spread_odds": -135.0,
         "away_spread_odds": -105.0,
         "total": 2.5,
         "over_odds": -110.0,
         "under_odds": -110.0,
-        "home_moneyline": -125,
-        "away_moneyline": 350,
-        "draw_moneyline": 275.0
+        "home_moneyline": -120,
+        "away_moneyline": 340,
+        "draw_moneyline": 265.0
       },
-      "pregame_odds_captured_at": "2026-12-05T16:13:08",
+      "pregame_odds_captured_at": "2026-12-05T22:58:12",
       "kickoff": "2026-12-06T14:00Z",
       "pregame_weather": {
         "city": "Newcastle upon Tyne",
-        "temp_c": 7.1,
+        "temp_c": 7.8,
         "precip_probability_pct": 2,
         "precip_mm": 0.0,
-        "wind_kmh": 2.9,
-        "cloud_cover_pct": 69,
+        "wind_kmh": 4.7,
+        "cloud_cover_pct": 83,
         "forecast_hour": "2026-12-06T14:00"
       },
       "pregame_home_form": {
@@ -134659,14 +134786,14 @@
           "ga": 15
         }
       },
-      "pregame_intel_captured_at": "2026-12-05T16:13:08",
-      "wr_confidence_kickoff": 59.0,
+      "pregame_intel_captured_at": "2026-12-05T22:58:12",
+      "wr_confidence_kickoff": 58.89473684210526,
       "wr_breakdown_kickoff": {
         "base": 55.0,
         "impact_scale": 0.1,
-        "record_mod": 0.0,
-        "record_win_pct": 50.0,
-        "record_settled": 46,
+        "record_mod": -0.105,
+        "record_win_pct": 47.059,
+        "record_settled": 51,
         "agree_mod": 0.0,
         "conflict_mod": 0.0,
         "clv_mod": 0.0,
@@ -134708,26 +134835,26 @@
       "note": "Pass. 52.8% vs 52.4% implied, so no edge.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "NEW -125",
+        "spread_details": "NEW -120",
         "home_spread": -0.5,
         "home_spread_odds": -135.0,
         "away_spread_odds": -105.0,
         "total": 2.5,
         "over_odds": -110.0,
         "under_odds": -110.0,
-        "home_moneyline": -125,
-        "away_moneyline": 350,
-        "draw_moneyline": 275.0
+        "home_moneyline": -120,
+        "away_moneyline": 340,
+        "draw_moneyline": 265.0
       },
-      "pregame_odds_captured_at": "2026-12-05T16:13:08",
+      "pregame_odds_captured_at": "2026-12-05T22:58:12",
       "kickoff": "2026-12-06T14:00Z",
       "pregame_weather": {
         "city": "Newcastle upon Tyne",
-        "temp_c": 7.1,
+        "temp_c": 7.8,
         "precip_probability_pct": 2,
         "precip_mm": 0.0,
-        "wind_kmh": 2.9,
-        "cloud_cover_pct": 69,
+        "wind_kmh": 4.7,
+        "cloud_cover_pct": 83,
         "forecast_hour": "2026-12-06T14:00"
       },
       "pregame_home_form": {
@@ -134776,14 +134903,14 @@
           "ga": 15
         }
       },
-      "pregame_intel_captured_at": "2026-12-05T16:13:08",
-      "wr_confidence_kickoff": 53.0,
+      "pregame_intel_captured_at": "2026-12-05T22:58:12",
+      "wr_confidence_kickoff": 52.93684210526316,
       "wr_breakdown_kickoff": {
         "base": 53.0,
         "impact_scale": 0.06,
-        "record_mod": 0.0,
-        "record_win_pct": 50.0,
-        "record_settled": 46,
+        "record_mod": -0.063,
+        "record_win_pct": 47.059,
+        "record_settled": 51,
         "agree_mod": 0.0,
         "conflict_mod": 0.0,
         "clv_mod": -0.0,
@@ -134827,7 +134954,7 @@
         "provider": "DraftKings",
         "spread_details": "ARS -105",
         "home_spread": 0.5,
-        "home_spread_odds": -120.0,
+        "home_spread_odds": -125.0,
         "away_spread_odds": -115.0,
         "total": 2.5,
         "over_odds": -110.0,
@@ -134836,14 +134963,14 @@
         "away_moneyline": -105,
         "draw_moneyline": 255.0
       },
-      "pregame_odds_captured_at": "2026-12-05T16:13:08",
+      "pregame_odds_captured_at": "2026-12-05T22:58:12",
       "kickoff": "2026-12-06T16:30Z",
       "pregame_weather": {
         "city": "London",
-        "temp_c": 10.3,
+        "temp_c": 9.7,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 6.8,
+        "wind_kmh": 7.2,
         "cloud_cover_pct": 100,
         "forecast_hour": "2026-12-06T16:00"
       },
@@ -134893,14 +135020,14 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-12-05T16:13:08",
+      "pregame_intel_captured_at": "2026-12-05T22:58:12",
       "wr_confidence_kickoff": 49.0,
       "wr_breakdown_kickoff": {
         "base": 47.0,
         "impact_scale": 0.0,
-        "record_mod": 0.0,
-        "record_win_pct": 50.0,
-        "record_settled": 46,
+        "record_mod": -0.0,
+        "record_win_pct": 47.059,
+        "record_settled": 51,
         "agree_mod": 0.0,
         "conflict_mod": 0.0,
         "clv_mod": 0.0,
