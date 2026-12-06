@@ -53715,25 +53715,25 @@
       "id": 472,
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "EVE +135",
+        "spread_details": "EVE +125",
         "home_spread": -0.5,
-        "home_spread_odds": 125.0,
-        "away_spread_odds": -175.0,
+        "home_spread_odds": 115.0,
+        "away_spread_odds": -160.0,
         "total": 2.5,
-        "over_odds": -105.0,
-        "under_odds": -120.0,
-        "home_moneyline": 135,
-        "away_moneyline": 205,
-        "draw_moneyline": 240.0
+        "over_odds": 105.0,
+        "under_odds": -130.0,
+        "home_moneyline": 125,
+        "away_moneyline": 235,
+        "draw_moneyline": 225.0
       },
-      "pregame_odds_captured_at": "2026-12-06T03:50:48",
+      "pregame_odds_captured_at": "2026-12-06T13:03:07",
       "kickoff": "2026-12-06T14:00Z",
       "pregame_weather": {
         "city": "Liverpool",
-        "temp_c": 10.5,
-        "precip_probability_pct": 0,
+        "temp_c": 10.6,
+        "precip_probability_pct": 4,
         "precip_mm": 0.0,
-        "wind_kmh": 5.8,
+        "wind_kmh": 11.2,
         "cloud_cover_pct": 100,
         "forecast_hour": "2026-12-06T14:00"
       },
@@ -53783,7 +53783,7 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-12-06T03:50:48",
+      "pregame_intel_captured_at": "2026-12-06T13:03:07",
       "wr_confidence_kickoff": 56.85263157894737,
       "wr_breakdown_kickoff": {
         "base": 57.0,
@@ -54020,26 +54020,26 @@
       "id": 474,
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "ARS -105",
+        "spread_details": "ARS -110",
         "home_spread": 0.5,
         "home_spread_odds": -120.0,
-        "away_spread_odds": -115.0,
+        "away_spread_odds": -120.0,
         "total": 2.5,
         "over_odds": -115.0,
-        "under_odds": -110.0,
-        "home_moneyline": 295,
-        "away_moneyline": -105,
-        "draw_moneyline": 255.0
+        "under_odds": -105.0,
+        "home_moneyline": 310,
+        "away_moneyline": -110,
+        "draw_moneyline": 250.0
       },
-      "pregame_odds_captured_at": "2026-12-06T03:50:48",
+      "pregame_odds_captured_at": "2026-12-06T13:03:07",
       "kickoff": "2026-12-06T16:30Z",
       "pregame_weather": {
         "city": "London",
-        "temp_c": 9.6,
+        "temp_c": 9.4,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 8.6,
-        "cloud_cover_pct": 100,
+        "wind_kmh": 7.6,
+        "cloud_cover_pct": 94,
         "forecast_hour": "2026-12-06T16:00"
       },
       "pregame_home_form": {
@@ -54088,7 +54088,7 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-12-06T03:50:48",
+      "pregame_intel_captured_at": "2026-12-06T13:03:07",
       "wr_confidence_kickoff": 53.915789473684214,
       "wr_breakdown_kickoff": {
         "base": 54.0,
@@ -134601,25 +134601,25 @@
       "note": "Pass. 41.3% vs 42.6% implied.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "EVE +135",
+        "spread_details": "EVE +125",
         "home_spread": -0.5,
-        "home_spread_odds": 125.0,
-        "away_spread_odds": -175.0,
+        "home_spread_odds": 115.0,
+        "away_spread_odds": -160.0,
         "total": 2.5,
-        "over_odds": -105.0,
-        "under_odds": -120.0,
-        "home_moneyline": 135,
-        "away_moneyline": 205,
-        "draw_moneyline": 240.0
+        "over_odds": 105.0,
+        "under_odds": -130.0,
+        "home_moneyline": 125,
+        "away_moneyline": 235,
+        "draw_moneyline": 225.0
       },
-      "pregame_odds_captured_at": "2026-12-06T03:50:48",
+      "pregame_odds_captured_at": "2026-12-06T13:03:07",
       "kickoff": "2026-12-06T14:00Z",
       "pregame_weather": {
         "city": "Liverpool",
-        "temp_c": 10.5,
-        "precip_probability_pct": 0,
+        "temp_c": 10.6,
+        "precip_probability_pct": 4,
         "precip_mm": 0.0,
-        "wind_kmh": 5.8,
+        "wind_kmh": 11.2,
         "cloud_cover_pct": 100,
         "forecast_hour": "2026-12-06T14:00"
       },
@@ -134669,7 +134669,7 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-12-06T03:50:48",
+      "pregame_intel_captured_at": "2026-12-06T13:03:07",
       "wr_confidence_kickoff": 43.5,
       "wr_breakdown_kickoff": {
         "base": 41.0,
@@ -134718,26 +134718,26 @@
       "note": "Pass. 54.6% vs 55.6% implied. Newcastle have lost 8 of their last 9 derbies; Sunderland are missing Meunier (banned) and Le Fee, and Mukiele is a doubt.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "NEW -130",
+        "spread_details": "NEW -135",
         "home_spread": -0.5,
-        "home_spread_odds": -140.0,
-        "away_spread_odds": 100.0,
+        "home_spread_odds": -150.0,
+        "away_spread_odds": 105.0,
         "total": 2.5,
-        "over_odds": -110.0,
-        "under_odds": -110.0,
-        "home_moneyline": -130,
-        "away_moneyline": 370,
+        "over_odds": 100.0,
+        "under_odds": -120.0,
+        "home_moneyline": -135,
+        "away_moneyline": 400,
         "draw_moneyline": 270.0
       },
-      "pregame_odds_captured_at": "2026-12-06T03:50:48",
+      "pregame_odds_captured_at": "2026-12-06T13:03:07",
       "kickoff": "2026-12-06T14:00Z",
       "pregame_weather": {
         "city": "Newcastle upon Tyne",
-        "temp_c": 7.7,
+        "temp_c": 7.6,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 3.2,
-        "cloud_cover_pct": 84,
+        "wind_kmh": 4.0,
+        "cloud_cover_pct": 94,
         "forecast_hour": "2026-12-06T14:00"
       },
       "pregame_home_form": {
@@ -134786,7 +134786,7 @@
           "ga": 15
         }
       },
-      "pregame_intel_captured_at": "2026-12-06T03:50:48",
+      "pregame_intel_captured_at": "2026-12-06T13:03:07",
       "wr_confidence_kickoff": 58.89473684210526,
       "wr_breakdown_kickoff": {
         "base": 55.0,
@@ -134835,26 +134835,26 @@
       "note": "Pass. 52.8% vs 52.4% implied, so no edge.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "NEW -130",
+        "spread_details": "NEW -135",
         "home_spread": -0.5,
-        "home_spread_odds": -140.0,
-        "away_spread_odds": 100.0,
+        "home_spread_odds": -150.0,
+        "away_spread_odds": 105.0,
         "total": 2.5,
-        "over_odds": -110.0,
-        "under_odds": -110.0,
-        "home_moneyline": -130,
-        "away_moneyline": 370,
+        "over_odds": 100.0,
+        "under_odds": -120.0,
+        "home_moneyline": -135,
+        "away_moneyline": 400,
         "draw_moneyline": 270.0
       },
-      "pregame_odds_captured_at": "2026-12-06T03:50:48",
+      "pregame_odds_captured_at": "2026-12-06T13:03:07",
       "kickoff": "2026-12-06T14:00Z",
       "pregame_weather": {
         "city": "Newcastle upon Tyne",
-        "temp_c": 7.7,
+        "temp_c": 7.6,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 3.2,
-        "cloud_cover_pct": 84,
+        "wind_kmh": 4.0,
+        "cloud_cover_pct": 94,
         "forecast_hour": "2026-12-06T14:00"
       },
       "pregame_home_form": {
@@ -134903,7 +134903,7 @@
           "ga": 15
         }
       },
-      "pregame_intel_captured_at": "2026-12-06T03:50:48",
+      "pregame_intel_captured_at": "2026-12-06T13:03:07",
       "wr_confidence_kickoff": 52.93684210526316,
       "wr_breakdown_kickoff": {
         "base": 53.0,
@@ -134952,26 +134952,26 @@
       "note": "Fade. 47% blended vs 51.2% implied. Saka and Zubimendi are out and Rice is doubtful.",
       "pregame_odds": {
         "provider": "DraftKings",
-        "spread_details": "ARS -105",
+        "spread_details": "ARS -110",
         "home_spread": 0.5,
         "home_spread_odds": -120.0,
-        "away_spread_odds": -115.0,
+        "away_spread_odds": -120.0,
         "total": 2.5,
         "over_odds": -115.0,
-        "under_odds": -110.0,
-        "home_moneyline": 295,
-        "away_moneyline": -105,
-        "draw_moneyline": 255.0
+        "under_odds": -105.0,
+        "home_moneyline": 310,
+        "away_moneyline": -110,
+        "draw_moneyline": 250.0
       },
-      "pregame_odds_captured_at": "2026-12-06T03:50:48",
+      "pregame_odds_captured_at": "2026-12-06T13:03:07",
       "kickoff": "2026-12-06T16:30Z",
       "pregame_weather": {
         "city": "London",
-        "temp_c": 9.6,
+        "temp_c": 9.4,
         "precip_probability_pct": 0,
         "precip_mm": 0.0,
-        "wind_kmh": 8.6,
-        "cloud_cover_pct": 100,
+        "wind_kmh": 7.6,
+        "cloud_cover_pct": 94,
         "forecast_hour": "2026-12-06T16:00"
       },
       "pregame_home_form": {
@@ -135020,7 +135020,7 @@
           "ga": 6
         }
       },
-      "pregame_intel_captured_at": "2026-12-06T03:50:48",
+      "pregame_intel_captured_at": "2026-12-06T13:03:07",
       "wr_confidence_kickoff": 49.0,
       "wr_breakdown_kickoff": {
         "base": 47.0,
